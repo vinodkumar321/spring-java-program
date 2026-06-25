@@ -1,4 +1,4 @@
-package com.javatpoint.microservice.springjavaprogram.Interview3;
+package com.javatpoint.microservice.springjavaprogram.Interview3.SystemDesign;
 
 import java.math.BigDecimal;
 import java.util.ArrayList;

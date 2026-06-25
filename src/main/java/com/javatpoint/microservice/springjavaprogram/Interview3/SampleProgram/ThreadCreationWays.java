@@ -1,4 +1,4 @@
-package com.javatpoint.microservice.springjavaprogram.Interview3;
+package com.javatpoint.microservice.springjavaprogram.Interview3.SampleProgram;
 
 import java.util.concurrent.*;
 
